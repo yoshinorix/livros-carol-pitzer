@@ -201,7 +201,7 @@ blockquote p{margin:0}
 .car-track::-webkit-scrollbar{display:none}
 .car-card{flex:0 0 clamp(150px,22vw,220px);scroll-snap-align:start;text-decoration:none;color:var(--prata);display:flex;flex-direction:column;gap:4px;transition:transform .35s ease}
 .car-card:hover{transform:translateY(-6px)}
-.car-card img,.car-ph{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px;background:#fff}
+.car-card img,.car-ph{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:4px;background:#fff}
 .car-ph{display:flex;align-items:flex-end;padding:16px;background:var(--vermelho)}
 .car-ph .t{font-size:clamp(20px,2.6vw,28px);line-height:.95;color:var(--branco)}
 .car-card>.t{font-size:22px;margin-top:8px;color:var(--amarelo)}
